@@ -2,9 +2,9 @@
 
 Fill in your information first.
 
-* **TODO: YOUR NAME** (The same as your name in Jamk's system) 
-* **TODO: COURSE CODE** (_TTC1050-30xx_)
-* **TODO:YOUR EMAIL at Jamk**
+* **TODO: YOUR NAME** (Jere Koskimäki) 
+* **TODO: COURSE CODE** (_TTC1050-3022_)
+* **TODO:AB6855@student.jamk.fi
 
 Note! Remember to make the repository **Private** and give **Developer rights** to your teacher (_Esa or Juha_).
 
