@@ -9,9 +9,9 @@ Rename this Markdown document in your repository and name it in the format **You
 
 Fill in your information.
 
-* **TODO: YOUR NAME** (The same as your name in Jamk's system) 
-* **TODO: COURSE CODE** (_TTC1050-30xx_)
-* **TODO:YOUR EMAIL at Jamk**
+* **TODO: YOUR NAME** (Jere Koskimäki) 
+* **TODO: COURSE CODE** (_TTC1050-3022_)
+* **TODO:YOUR EMAIL at Jamk** (AB6855@student.jamk.fi)
 
 ## Self-assessments 
 
@@ -27,7 +27,7 @@ Mark your attendance here. **80% attendance** is required on the first ten times
 
 | **Attendance** | w3 | w4 | w5 | w6 | w7 | w8 | w10 | w11 | w12 | w13 | total |
 |:---------------|:--:|:--:|:--:|:--:|:--:|:--:|:---:|:---:|:---:|:---:|:-----:|
-| **Attendance** | -  | -  | -  | -  | -  | -  |  -  |  -  |  -  |  -  | 0/10  |    
+| **Attendance** | X | -  | -  | -  | -  | -  |  -  |  -  |  -  |  -  | 0/10  |    
 
 * Note that **Week 14 and 16 are optional to participate** because they are reserved for a optional project that is not mandatory in this course.
 
