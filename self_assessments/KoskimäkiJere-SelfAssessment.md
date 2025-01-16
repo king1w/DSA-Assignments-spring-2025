@@ -27,26 +27,29 @@ Consider the following points in your self-assessment:
 
 In your answer, follow the following Self-Assessment Template.
 
-* **TODO: YOUR NAME**  
-* **TODO: YOUR EMAIL at Jamk**
+* **TODO: Jere Koskimäki**  
+* **TODO: AB6855@student.jamk.fi**
  
 ## 1. Introduction
 
-A brief summary of the purpose of this self-assessment and the areas it covers.
+Tässä kerron nykyisen tietämykseni kurssin aiheista ja mitkä ovat tavoitteeni kurssin suhteen
 
 ## 2. Skills
 
-Using concrete examples, describe your strengths and weaknesses in programming, especially in data structures and algorithms.
+Tällä hetkellä taitoja algoritmeihin ei ole ja kokemus nollassa. Ainoastaan on tietämys miten ne toimii. Ohjelmoinnista on suurin
+kokemus sillä on tullut ohjelmointiin keskityttyä ja tehty tietokantoja ja ohjelmia. 
 
 ## 3. Learning
 
-Mention what you know or have learned before the course about programming, algorithms, and data structures.
+tietämys on kurssin aiheista lähellä nollaa, sillä ainoa kokemus algoritmeistä on se että kun haet tietoa jostain niin sitten näät mainoksia aiheesta seuraavat 2 viikkoa.
 
 ## 4. Objectives
 
-Document your goals and what you are trying to achieve in programming in general and data structures and algorithms in particular in this course.
+Tavoitteena oppia miten algoritmit toimii sillä ne on iso osa yritysten markkinointia. Jos algortmi on hyvä niin sillon yritys on jatkuvasti näkyvillä ihmisille jotka on kiinnostunut yritykseen liittyvistä tuotteista/palveluista. 
+
+Tavoitteena on myöskin tietenkin päästä kurssista läpi
 
 ## 5. Conclusion
 
-Summarize the self-assessment and outline the next steps and your own goals.
+Yhteenvetona: Tavoite oppia algoritmeistä ja miten määrittää niitä yrityksella ja päästä kurssista läpi.
 
