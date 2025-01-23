@@ -12,7 +12,7 @@ def numbers(b):
 
 
 # Test
-input_01_01 = 5
+input_01_01 = 13
 # TODO: Set the correct input value
 
 response_01_01 = numbers(input_01_01)
