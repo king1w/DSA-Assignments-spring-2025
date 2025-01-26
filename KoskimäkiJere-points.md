@@ -39,7 +39,7 @@ Usually one point per assignment if the answer is correct and the test in assign
 
 | **Assignment** | 1.1 | 1.2 | 1.3 | 1.4 | 2.1 | 2.2 | 2.3 | 2.4 | total |
 |:---------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|
-| **Done**       |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  | 0/8p  |
+| **Done**       |  X  |  X  |  X |  X  |  X  |  -  |  -  |  -  | 5/8p  |
 
 #### Assignment 3 and 4
 
@@ -62,7 +62,7 @@ Weekly Home exercises (see week number like w3 == week 3, etc.). One point if at
 
 | **Exercises** | 01 (w3) | 02 (w4) | 03 (w5) | 04 (w6) | 05 (w7) | 06 (w8) | total |
 |:--------------|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-----:|
-| **Done**      |    -    |    -    |    -    |    -    |    -    |    -    | 0/6p  |
+| **Done**      |    X   |    X    |    -    |    -    |    -    |    -    | 2/6p  |
 
 You show activity by doing home exercises. It is enough that the task is correct in your opinion.
 
