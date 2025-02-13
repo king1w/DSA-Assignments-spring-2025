@@ -9,7 +9,7 @@ def generate_multiplication_table(n):
     for row in table:
         formatted_row = " ".join(f"{value:3}" for value in row)
         print(formatted_row)
-n = 10 
+n = 10
 generate_multiplication_table(n)
 
     
