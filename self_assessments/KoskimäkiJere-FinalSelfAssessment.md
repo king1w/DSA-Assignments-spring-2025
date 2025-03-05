@@ -27,27 +27,27 @@ Consider the following points in your final self-assessment:
 
 In your answer, follow the following **Self-Assessment Template**.
 
-* **TODO: YOUR NAME**  
-* **TODO: YOUR EMAIL at Jamk**
+* **TODO: Jere Koskimäki**  
+* **TODO: AB6855**
  
 ## 1. Introduction
 
-A brief summary of the purpose of this self-assessment and the areas it covers.
+This Self-assessment is for me to see if i have learned anything in this class.
 
 ## 2. Skills
 
-Using concrete examples, describe your strengths and weaknesses in programming, especially in data structures and algorithms.
+Well... programming isnt one of my main strengths as i am more about designing ict-infrastructure. My strengs are in that area. but in programming One of my main strength would be 
+that i can think very logically how code needs to be structured and how variables move and change from point a to point b. As from algorithms i know how to see that is the algorithm good or is it too slow/big. 
 
 ## 3. Learning
 
-Mention what you know or have learned and the skills you have developed in programming, algorithms, and data structures during this course.
+I know how to compare algoritms and how to make one and not confusing it to social media algoritms.
 
 ## 4. Objectives
 
-Document your future goals and what you are trying to achieve in programming in general and in data structures and algorithms in particular.
+My future goal isnt in programming. My future is in system administration career
 
 ## 5. Conclusion
 
-Summarize the final self-assessment and outline the next steps and your own future goals.
-   
+My next step is to pass all needed courses and learn more abbout web management and system admistration
 

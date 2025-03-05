@@ -27,7 +27,7 @@ Mark your attendance here. **80% attendance** is required on the first ten times
 
 | **Attendance** | w3 | w4 | w5 | w6 | w7 | w8 | w10 | w11 | w12 | w13 | total |
 |:---------------|:--:|:--:|:--:|:--:|:--:|:--:|:---:|:---:|:---:|:---:|:-----:|
-| **Attendance** | X | X  | X  | -  | X  | X  |  -  |  -  |  -  |  -  | 0/10  |    
+| **Attendance** | X | X  | X  | -  | X  | X  |  X  |  -  |  -  |  -  | 0/10  |    
 
 * Note that **Week 14 and 16 are optional to participate** because they are reserved for a optional project that is not mandatory in this course.
 
@@ -52,7 +52,7 @@ Usually one point per assignment if the answer is correct and the test in assign
 
 | **Assignment** | 5.1 | 5.2 | 5.3 | 5.4 | 6.1 | 6.2 | 6.3 (2p) | total |
 |:---------------|:---:|:---:|:---:|:---:|:---:|:---:|:--------:|:-----:|
-| **Done**       |  -  |  -  |  -  |  -  |  -  |  -  |    -     | 0/8p  |
+| **Done**       |  x  |  x  |  x  |  x  |  -  |  -  |    -     | 4/8p  |
 
 The teacher gives the final score.
 
