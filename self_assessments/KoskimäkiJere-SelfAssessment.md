@@ -25,7 +25,7 @@ Consider the following points in your self-assessment:
 
 # Self-Assessment Template 
 
-In your answer, follow the following Self-Assessment Template.
+In your answer, follow the following Self-Assessment Template
 
 * **TODO: Jere Koskimäki**  
 * **TODO: AB6855@student.jamk.fi**
