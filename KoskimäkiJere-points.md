@@ -52,7 +52,7 @@ Usually one point per assignment if the answer is correct and the test in assign
 
 | **Assignment** | 5.1 | 5.2 | 5.3 | 5.4 | 6.1 | 6.2 | 6.3 (2p) | total |
 |:---------------|:---:|:---:|:---:|:---:|:---:|:---:|:--------:|:-----:|
-| **Done**       |  x  |  x  |  x  |  x  |  -  |  -  |    -     | 4/8p  |
+| **Done**       |  x  |  x  |  x  |  x  |  X |  -  |    -     | 5/8p  |
 
 The teacher gives the final score.
 
@@ -70,7 +70,7 @@ You show activity by doing home exercises. It is enough that the task is correct
 
 | **Final Self-assessment** | 
 |:-------------------------:|
-|             -             |
+|             X             |
 
 Remember to return the final self-assessment after completing the course.
 

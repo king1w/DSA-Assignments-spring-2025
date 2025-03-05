@@ -49,5 +49,5 @@ My future goal isnt in programming. My future is in system administration career
 
 ## 5. Conclusion
 
-My next step is to pass all needed courses and learn more abbout web management and system admistration
+My next step is to pass all needed courses and learn more abbout web management and system admistration.
 
